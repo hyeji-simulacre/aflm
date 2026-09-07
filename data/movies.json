@@ -7347,5 +7347,51 @@
       "director": "tmdb",
       "poster_url": "tmdb"
     }
+  },
+  {
+    "id": "frankenstein-2025",
+    "record_kind": "movie",
+    "note": null,
+    "watched_via": {
+      "kind": "ott",
+      "name": "Netflix"
+    },
+    "edition": null,
+    "title": "Frankenstein",
+    "title_notion_original": null,
+    "title_original": "Frankenstein",
+    "title_ko": "프랑켄슈타인",
+    "title_local": null,
+    "first_line": "(Farthermost North, 1897.)\nKaptajn! Kaptajn! Can we say some?",
+    "style": "일상대화형",
+    "style_group": "dialogue",
+    "genre": [
+      "드라마",
+      "판타지",
+      "공포"
+    ],
+    "genre_notion_original": null,
+    "tags": [],
+    "released": "2025",
+    "released_notion_original": null,
+    "release_date": "2025-10-17",
+    "director": "Guillermo del Toro",
+    "director_ko": null,
+    "country": "US",
+    "poster_url": "https://image.tmdb.org/t/p/w500/g4JtvGlQO7DByTI6frUobqvSL3R.jpg",
+    "tmdb_id": 1062722,
+    "kmdb_id": null,
+    "created_at": "2026-09-07T04:09:03.149Z",
+    "updated_at": "2026-09-07T04:09:03.149Z",
+    "source": {
+      "first_line": "human",
+      "style": "human",
+      "title": "human",
+      "genre": "tmdb",
+      "released": "tmdb",
+      "title_ko": "tmdb",
+      "director": "tmdb",
+      "poster_url": "tmdb"
+    }
   }
 ]
