@@ -7393,5 +7393,51 @@
       "director": "tmdb",
       "poster_url": "tmdb"
     }
+  },
+  {
+    "id": "the-rocky-horror-picture-show-1975",
+    "record_kind": "movie",
+    "note": "노래를 부른 건데... 화법에 없다.",
+    "watched_via": {
+      "kind": "ott",
+      "name": "Disney+"
+    },
+    "edition": null,
+    "title": "The Rocky Horror Picture Show",
+    "title_notion_original": null,
+    "title_original": "The Rocky Horror Picture Show",
+    "title_ko": "록키 호러 픽쳐 쇼",
+    "title_local": null,
+    "first_line": "Michael Rennie was ill the day the earth stood still but he told us where we stand",
+    "style": "독백형",
+    "style_group": "monologue",
+    "genre": [
+      "코미디",
+      "SF",
+      "공포"
+    ],
+    "genre_notion_original": null,
+    "tags": [],
+    "released": "1975",
+    "released_notion_original": null,
+    "release_date": "1975-08-14",
+    "director": "Jim Sharman",
+    "director_ko": null,
+    "country": "GB",
+    "poster_url": "https://image.tmdb.org/t/p/w500/3pyE6ZqDbuJi7zrNzzQzcKTWdmN.jpg",
+    "tmdb_id": 36685,
+    "kmdb_id": null,
+    "created_at": "2026-09-16T07:27:44.564Z",
+    "updated_at": "2026-09-16T07:27:44.564Z",
+    "source": {
+      "first_line": "human",
+      "style": "human",
+      "title": "human",
+      "genre": "tmdb",
+      "released": "tmdb",
+      "title_ko": "tmdb",
+      "director": "tmdb",
+      "poster_url": "tmdb"
+    }
   }
 ]
